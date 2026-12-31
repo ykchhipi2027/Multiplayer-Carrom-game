@@ -1,0 +1,6 @@
+{
+  "name": "Karo",
+  "description": "Desktop-first minimalistic real-time 1v1 online multiplayer Carrom board game with Nordic birch aesthetics and Classic Queen cover rules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
